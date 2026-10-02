@@ -1,0 +1,67 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+:root {
+  --theme-primary: #0f3b5f;
+  --theme-primary-deep: #0a2540;
+  --theme-soft: #edf5ff;
+  --theme-surface: rgba(255, 255, 255, 0.72);
+  --theme-ink: #20231f;
+}
+body {
+  background:
+    radial-gradient(circle at top left, rgba(138, 180, 232, 0.28), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(207, 224, 246, 0.6), transparent 30%),
+    linear-gradient(180deg, #f8f7f2 0%, #f4f7fb 100%);
+  color: var(--theme-ink);
+  font-family: Manrope, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+::selection {
+  background: #dbeafc;
+  color: #0a2540;
+}
+:focus-visible {
+  outline: 2px solid #0f3b5f;
+  outline-offset: 3px;
+}
+.premium-panel {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(237, 245, 255, 0.72));
+  border: 1px solid rgba(15, 59, 95, 0.08);
+  box-shadow: 0 24px 60px -36px rgba(15, 59, 95, 0.45);
+  backdrop-filter: blur(10px);
+}
+@media (max-width: 767px) {
+  body.has-sticky-cta {
+    padding-bottom: 76px;
+  }
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,28 @@
+// EDITABLE: central image library — replace URLs with brand photography when available.
+export const images = {
+  hero: "/6646c8d5-6b87-4c81-a7c4-f0d5c8ec0464.jpg",
+  intro: "/72a30aeb-f1b5-4bb7-9342-46f38fa33250.jpg",
+  farm: "/59fc1ffc-2297-46fa-a741-fbae83ce11b2.jpg",
+  lab: "/f1643e28-ad2d-431a-bb3c-be1031cd375c.jpg",
+  manufacturing: "/91360eee-f6c1-489f-9014-b7bdd39bc949.jpg",
+  ashwagandha: "/73fe692d-38a9-4c18-8233-dbde1a125af9.jpg",
+  turmeric: "/8c869795-f2ba-424d-a264-99425444acf7.jpg",
+  amla: "/d098b681-46da-47e6-b62c-cc885e7adfad.jpg",
+  triphala: "/166efb4a-ec20-4f02-ab49-079c8f05b0fe.jpg",
+  shatavari: "/108e3dc4-11c2-45ba-9a25-6f1ea4e31a5b.jpg",
+  brahmi: "/9c74eddd-40ae-4184-a7d5-6b71207649aa.jpg",
+  guduchi: "/0f7c4dc5-57a4-450f-b863-56934f35a75f.jpg",
+  tulsi: "/f278491a-a3a0-4f1f-8f61-0d6814e3ba42.jpg",
+  ginger: "/b38b6519-7677-4cfa-8fae-69c72f7ede95.jpg",
+  moringa: "/1e2f7ad0-20ad-43a6-8523-4d328c596955.jpg",
+  neem: "/be81ad81-72fa-402b-87ee-4b0d0ecccc26.jpg",
+  boswellia: "/2ca2f09b-8ef4-41ad-b8b9-2656e0a82fa3.jpg",
+  packaging: "/a203da52-44c6-4e63-93d8-ec3018c72848.jpg",
+  harvest: "/318855f2-4872-4a94-b51e-b9dfaf9fe156.jpg",
+  soil: "/0133c879-c7a8-4443-9560-943b5cf889f6.jpg",
+  womens: "/05696193-48d0-4e72-9885-37f26a7fc54e.jpg",
+  mens: "/35f24a02-61fc-4618-be5f-0f2211602769.jpg",
+  ageing: "/f99c2a61-9134-4cdb-8636-949b500747e9.jpg",
+  daily: "/f68c0fe7-b970-458a-80e9-d5462ab5d092.jpg",
+  ayurveda: "/6c5ade20-332e-4673-8079-ed8cc30f3a15.jpg"
+};
