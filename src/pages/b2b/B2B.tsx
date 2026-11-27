@@ -11,7 +11,7 @@ export function B2B() {
   useSEO({
     title: 'B2B Partnerships — Your Product Idea. Our Manufacturing Expertise.',
     description:
-    'Whether you are launching your first wellness brand or expanding an existing portfolio, explore Vrukshya Vaidya Ayurveda as a potential manufacturing partner.',
+    'Whether you are launching your first wellness brand or expanding an existing portfolio, explore VRIKSHA VAIDYA AYURVEDA as a potential manufacturing partner.',
     path: '/b2b',
     image: images.lab
   });
@@ -22,7 +22,7 @@ export function B2B() {
         eyebrow="B2B / Partners"
         title="Your Product Idea. Our Manufacturing Expertise."
         crumbs={[{ label: 'B2B' }]}
-        intro="Whether you're launching your first wellness brand or expanding an existing portfolio, Vrukshya Vaidya Ayurveda can be presented as a potential manufacturing partner.">
+        intro="Whether you're launching your first wellness brand or expanding an existing portfolio, VRIKSHA VAIDYA AYURVEDA can be presented as a potential manufacturing partner.">
         
         <div className="flex flex-col gap-3 sm:flex-row">
           <ButtonLink to="/private-label#enquiry" arrow>
@@ -64,7 +64,7 @@ export function B2B() {
             <SectionHeader tone="light" eyebrow="Capabilities" title={<span id="b2b-services">From concept to finished product</span>} />
             <Reveal>
               <p className="mt-6 text-[14px] text-ivory/65 leading-relaxed">
-                Services are subject to Vrukshya Vaidya Ayurveda's actual manufacturing capabilities and licences, and will be confirmed per
+                Services are subject to VRIKSHA VAIDYA AYURVEDA's actual manufacturing capabilities and licences, and will be confirmed per
                 project.
               </p>
             </Reveal>

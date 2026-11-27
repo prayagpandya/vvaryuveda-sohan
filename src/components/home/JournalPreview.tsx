@@ -11,7 +11,7 @@ export function JournalPreview() {
     <section className="bg-ivory py-24 md:py-32" aria-labelledby="journal-preview-heading">
       <div className="mx-auto max-w-site px-5 md:px-8 lg:px-12">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <SectionHeader eyebrow="Vrukshya Wellness Journal" title={<span id="journal-preview-heading">Knowledge, Thoughtfully Shared</span>} />
+          <SectionHeader eyebrow="VRIKSHA VAIDYA AYURVEDA Journal" title={<span id="journal-preview-heading">Knowledge, Thoughtfully Shared</span>} />
           <Reveal className="shrink-0">
             <ButtonLink to="/journal" variant="outline" arrow>
               Read the Journal

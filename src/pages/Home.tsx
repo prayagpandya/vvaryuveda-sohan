@@ -4,8 +4,6 @@ import { HomeIntro } from '../components/home/HomeIntro';
 import { PhilosophyPillars } from '../components/home/PhilosophyPillars';
 import { PositioningJourney } from '../components/home/PositioningJourney';
 import { CategoryShowcase } from '../components/home/CategoryShowcase';
-import { FeaturedConcepts } from '../components/home/FeaturedConcepts';
-import { ProductFinder } from '../components/products/ProductFinder';
 import { IngredientsPreview } from '../components/home/IngredientsPreview';
 import { FarmTeaser } from '../components/home/FarmTeaser';
 import { ResponsibleWellness } from '../components/home/ResponsibleWellness';
@@ -19,7 +17,7 @@ export function Home() {
   useSEO({
     title: `${siteConfig.name} | Ancient Wisdom. Modern Wellness.`,
     description:
-    'Rooted in traditional Ayurvedic wisdom and developed for contemporary lifestyles, Vrukshya Vaidya Ayurveda brings together Ayurvedic formulations, botanical ingredients and nutraceutical wellness solutions.',
+    'Rooted in traditional Ayurvedic wisdom and developed for contemporary lifestyles, VRIKSHA VAIDYA AYURVEDA brings together Ayurvedic formulations, botanical ingredients and nutraceutical wellness solutions.',
     path: '/',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -30,9 +28,10 @@ export function Home() {
       logo: siteConfig.logoUrl,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: '7071 - Roontha Shopping Hub, Near Mumbai Agra Highway, Indiranagar',
+        streetAddress: siteConfig.address.streetAddress,
         addressLocality: siteConfig.address.locality,
         addressRegion: siteConfig.address.region,
+        postalCode: siteConfig.address.postalCode,
         addressCountry: siteConfig.address.country
       }
     }
@@ -45,12 +44,6 @@ export function Home() {
       <PhilosophyPillars />
       <PositioningJourney />
       <CategoryShowcase />
-      <FeaturedConcepts />
-      <section className="bg-ivory py-24 md:py-32" aria-label="Find your product">
-        <div className="mx-auto max-w-site px-5 md:px-8 lg:px-12">
-          <ProductFinder />
-        </div>
-      </section>
       <FarmTeaser />
       <IngredientsPreview />
       <ResponsibleWellness />

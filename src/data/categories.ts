@@ -30,7 +30,7 @@ export const categories: Category[] = [
   headline: 'Nutrition Designed for Modern Lifestyles',
   description: 'Nutrition-focused formulations for everyday wellness.',
   intro:
-  'Nutraceuticals occupy an important space between everyday nutrition and specialised wellness. Vrukshya Vaidya Ayurveda develops nutraceutical concepts around nutrients, botanical ingredients and other permitted ingredients appropriate to the relevant product category.',
+  'Nutraceuticals occupy an important space between everyday nutrition and specialised wellness. VRIKSHA VAIDYA AYURVEDA develops nutraceutical concepts around nutrients, botanical ingredients and other permitted ingredients appropriate to the relevant product category.',
   portfolio: [
   'Vitamins & minerals',
   'Botanical extracts',
@@ -54,7 +54,7 @@ export const categories: Category[] = [
   headline: 'The Intelligence of Plants',
   description: 'Botanical products designed for contemporary lifestyles.',
   intro:
-  'Plants have been part of traditional Indian wellness practices for generations. Vrukshya Vaidya Ayurveda explores the responsible use of botanical ingredients in products designed around modern wellness requirements.',
+  'Plants have been part of traditional Indian wellness practices for generations. VRIKSHA VAIDYA AYURVEDA explores the responsible use of botanical ingredients in products designed around modern wellness requirements.',
   portfolio: ['Identify', 'Source', 'Standardise', 'Formulate', 'Test', 'Deliver'],
   image: images.tulsi
 },
@@ -121,7 +121,7 @@ export const categories: Category[] = [
   headline: 'Thoughtful Wellness for Every Stage of Life',
   description: "Healthy ageing support within our nutraceutical, women's and men's portfolios.",
   intro:
-  "Healthy ageing appears across the Vrukshya Vaidya portfolio — within nutraceuticals, women's wellness and men's wellness — approached through nutritional and botanical support as part of a balanced lifestyle.",
+  "Healthy ageing is approached through nutritional and botanical support as part of a balanced lifestyle.",
   portfolio: ['Healthy ageing support', 'Bone & nutritional wellness', 'Botanical wellness', 'Daily nutrition'],
   image: images.ageing
 }];

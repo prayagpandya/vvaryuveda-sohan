@@ -2,7 +2,7 @@ import type { Article } from '../types/content';
 import { images } from './images';
 
 /**
- * EDITABLE: Vrukshya Wellness Journal. Titles from the client brand document.
+ * EDITABLE: VRIKSHA VAIDYA AYURVEDA Wellness Journal. Titles from the client brand document.
  * Body copy is general educational draft content — review before publication.
  */
 export const articles: Article[] = [

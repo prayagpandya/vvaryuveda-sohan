@@ -14,7 +14,7 @@ export function PrivateLabel() {
   useSEO({
     title: 'Private Label & Third-Party Manufacturing — Build Your Wellness Brand',
     description:
-    'Have a wellness idea but no manufacturing infrastructure? Move from idea to formulation, prototype, testing, packaging, production and market with Vrukshya Vaidya Ayurveda.',
+    'Have a wellness idea but no manufacturing infrastructure? Move from idea to formulation, prototype, testing, packaging, production and market with VRIKSHA VAIDYA AYURVEDA.',
     path: '/private-label',
     image: images.packaging
   });

@@ -47,7 +47,7 @@ export function Legal() {
 
   useSEO({
     title: page?.title ?? 'Page not found',
-    description: page ? `${page.title} — Vrukshya Vaidya Ayurveda.` : 'Page not found.',
+    description: page ? `${page.title} — VRIKSHA VAIDYA AYURVEDA.` : 'Page not found.',
     path: `/legal/${slug ?? ''}`
   });
 

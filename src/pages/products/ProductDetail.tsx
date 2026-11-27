@@ -42,7 +42,7 @@ export function ProductDetail() {
       name: product.name,
       description: product.description,
       image: product.image,
-      brand: { '@type': 'Brand', name: 'Vrukshya Vaidya Ayurveda' }
+      brand: { '@type': 'Brand', name: 'VRIKSHA VAIDYA AYURVEDA' }
     } :
     undefined
   });
@@ -101,7 +101,7 @@ export function ProductDetail() {
           <ButtonLink to="/contact" arrow>
             Enquire About This Product
           </ButtonLink>
-          <ButtonLink href={whatsappUrl(`Hello Vrukshya Vaidya Ayurveda, I would like to know more about ${product.name}.`)} external variant="outline">
+          <ButtonLink href={whatsappUrl(`Hello VRIKSHA VAIDYA AYURVEDA, I would like to know more about ${product.name}.`)} external variant="outline">
             Ask on WhatsApp
           </ButtonLink>
         </div>

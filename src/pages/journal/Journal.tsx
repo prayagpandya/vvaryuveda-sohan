@@ -12,9 +12,9 @@ export function Journal() {
   const [cat, setCat] = useState<'All' | JournalCategory>('All');
 
   useSEO({
-    title: 'Vrukshya Wellness Journal — Ayurveda, Ingredients & Consumer Education',
+    title: 'VRIKSHA VAIDYA AYURVEDA Journal — Ayurveda, Ingredients & Consumer Education',
     description:
-    'Educational articles on Ayurveda, botanical ingredients, nutraceuticals and responsible consumer choices from the Vrukshya Wellness Journal.',
+    'Educational articles on Ayurveda, botanical ingredients, nutraceuticals and responsible consumer choices from the VRIKSHA VAIDYA AYURVEDA Wellness Journal.',
     path: '/journal'
   });
 
@@ -33,7 +33,7 @@ export function Journal() {
     <>
       <PageHero
         eyebrow="Ayurveda Knowledge Centre"
-        title="Vrukshya Wellness Journal"
+        title="VRIKSHA VAIDYA AYURVEDA Wellness Journal"
         crumbs={[{ label: 'Wellness Journal' }]}
         intro="Thoughtful, responsible reading on Ayurveda, botanical ingredients, nutraceuticals and how to make informed everyday choices." />
       

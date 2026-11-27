@@ -32,11 +32,11 @@ export function Header() {
         }>
         
         <div className={`mx-auto flex max-w-site items-center justify-between gap-6 px-5 md:px-8 lg:px-12 transition-[height] duration-300 ${scrolled ? 'h-[72px]' : 'h-[88px]'}`}>
-          <Link to="/" className="flex shrink-0 items-center gap-3" aria-label="Vrukshya Vaidya Ayurveda — Home">
+          <Link to="/" className="flex shrink-0 items-center gap-3" aria-label="VRIKSHA VAIDYA AYURVEDA — Home">
             <Logo className="w-11 md:w-12" blend />
             <span className="flex flex-col leading-none">
-              <span className="font-serif text-[19px] md:text-[21px] font-semibold text-forest tracking-[0.01em]">Vrukshya Vaidya</span>
-              <span className="mt-1 text-[9.5px] font-semibold uppercase tracking-[0.42em] text-gold-deep">Ayurveda</span>
+              <span className="font-serif text-[19px] md:text-[21px] font-semibold text-forest tracking-[0.01em]">VRIKSHA VAIDYA</span>
+              <span className="mt-1 text-[9.5px] font-semibold uppercase tracking-[0.42em] text-gold-deep">AYURVEDA</span>
             </span>
           </Link>
 

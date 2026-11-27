@@ -1,9 +1,7 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Logo } from '../Logo';
 import { ButtonLink } from '../ui/ButtonLink';
 import { images } from '../../data/images';
-import { siteConfig } from '../../data/siteConfig';
 
 export function HomeHero() {
   const reduce = useReducedMotion();
@@ -28,7 +26,7 @@ export function HomeHero() {
           </motion.h1>
 
           <motion.p {...fade(0.1)} className="mt-8 max-w-xl text-[17px] leading-relaxed text-charcoal/80">
-            Rooted in traditional Ayurvedic wisdom and developed for contemporary lifestyles, Vrukshya Vaidya Ayurveda brings together Ayurvedic
+            Rooted in traditional Ayurvedic wisdom and developed for contemporary lifestyles, VRIKSHA VAIDYA AYURVEDA brings together Ayurvedic
             formulations, botanical ingredients and nutraceutical wellness solutions.
           </motion.p>
 

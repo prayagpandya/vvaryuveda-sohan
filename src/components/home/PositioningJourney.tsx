@@ -23,7 +23,7 @@ export function PositioningJourney() {
               There is a growing demand for products that feel natural while meeting modern expectations around quality, convenience and
               transparency.
             </p>
-            <p className="text-ivory">Vrukshya Vaidya Ayurveda sits at this intersection.</p>
+            <p className="text-ivory">VRIKSHA VAIDYA AYURVEDA sits at this intersection.</p>
           </Reveal>
         </div>
 

@@ -25,7 +25,7 @@ export function ArticleDetail() {
       description: article.excerpt,
       image: article.image,
       articleSection: article.category,
-      publisher: { '@type': 'Organization', name: 'Vrukshya Vaidya Ayurveda' }
+      publisher: { '@type': 'Organization', name: 'VRIKSHA VAIDYA AYURVEDA' }
     } :
     undefined
   });

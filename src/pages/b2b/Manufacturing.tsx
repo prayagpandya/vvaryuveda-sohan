@@ -14,7 +14,7 @@ export function Manufacturing() {
   useSEO({
     title: 'Ayurvedic & Nutraceutical Manufacturing — From Concept to Finished Product',
     description:
-    'Vrukshya Vaidya Ayurveda as a manufacturing partner for businesses developing products in the Ayurvedic, herbal and nutraceutical wellness space.',
+    'VRIKSHA VAIDYA AYURVEDA as a manufacturing partner for businesses developing products in the Ayurvedic, herbal and nutraceutical wellness space.',
     path: '/manufacturing',
     image: images.manufacturing
   });
@@ -31,7 +31,7 @@ export function Manufacturing() {
         <>
             <p className="font-serif text-2xl md:text-3xl italic text-gold-deep">From Concept to Finished Product</p>
             <p className="mt-5">
-              Vrukshya Vaidya Ayurveda can be positioned as a manufacturing partner for businesses seeking to develop products in the{' '}
+              VRIKSHA VAIDYA AYURVEDA can be positioned as a manufacturing partner for businesses seeking to develop products in the{' '}
               <strong className="font-semibold text-forest">Ayurvedic, herbal and nutraceutical wellness space</strong>, subject to its actual
               manufacturing capabilities and licences.
             </p>
@@ -48,6 +48,38 @@ export function Manufacturing() {
         </div>
       </PageHero>
 
+      <section className="bg-beige/40 py-20 md:py-28" aria-labelledby="manufacturing-gallery-heading">
+        <div className="mx-auto max-w-site px-5 md:px-8 lg:px-12">
+          <div className="mb-10 max-w-2xl">
+            <SectionHeader
+              eyebrow="From Botanical to Finished Form"
+              title={<span id="manufacturing-gallery-heading">A closer look at Ayurvedic manufacturing</span>}
+              intro="A visual overview of herbal raw materials, processing, production equipment, laboratory testing and finished-product handling."
+            />
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { src: images.ayurveda, alt: 'Traditional botanical ingredients and herbal raw materials', label: 'Botanical raw materials' },
+              { src: images.triphala, alt: 'Whole herbs and carefully prepared herbal powders', label: 'Herbal processing' },
+              { src: images.manufacturing, alt: 'Capsule production equipment in a clean manufacturing environment', label: 'Production equipment' },
+              { src: images.lab, alt: 'Laboratory testing and quality checks for botanical materials', label: 'Laboratory quality checks' },
+              { src: images.packaging, alt: 'Herbal products prepared for careful packaging', label: 'Hygienic product handling' }
+            ].map((image) => (
+              <figure key={image.label} className="overflow-hidden rounded-sm bg-ivory shadow-sm">
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-premium hover:scale-[1.03]"
+                />
+                <figcaption className="px-5 py-4 font-serif text-xl text-forest">{image.label}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="services" className="bg-ivory pb-24 md:pb-32 scroll-mt-24" aria-labelledby="services-heading">
         <div className="mx-auto max-w-site px-5 md:px-8 lg:px-12">
           <div className="grid gap-8 border-t border-charcoal/10 pt-16 lg:grid-cols-12">
@@ -56,7 +88,7 @@ export function Manufacturing() {
               <Reveal>
                 <p className="mt-6 flex items-start gap-2.5 rounded-md bg-beige/60 p-4 text-[13px] leading-relaxed text-charcoal/70">
                   <InfoIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold-deep" aria-hidden="true" />
-                  Editable service list — only services actually offered and confirmed by Vrukshya Vaidya Ayurveda will be presented as
+                  Editable service list — only services actually offered and confirmed by VRIKSHA VAIDYA AYURVEDA will be presented as
                   available.
                 </p>
               </Reveal>

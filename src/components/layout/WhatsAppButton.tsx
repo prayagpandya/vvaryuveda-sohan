@@ -7,7 +7,7 @@ export function WhatsAppButton() {
       href={whatsappUrl()}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Vrukshya Vaidya Ayurveda on WhatsApp"
+      aria-label="Chat with VRIKSHA VAIDYA AYURVEDA on WhatsApp"
       className="group fixed bottom-5 right-5 md:bottom-7 md:right-7 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#1F7A4D] text-white shadow-[0_10px_30px_-8px_rgba(16,41,29,0.55)] transition-transform duration-200 ease-premium hover:scale-105 active:scale-95">
       
       <svg viewBox="0 0 32 32" className="h-7 w-7" fill="currentColor" aria-hidden="true">

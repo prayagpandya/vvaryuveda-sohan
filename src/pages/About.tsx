@@ -18,7 +18,7 @@ export function About() {
   useSEO({
     title: 'About Us — A Modern Ayurvedic Wellness Company',
     description:
-    'Vrukshya Vaidya Ayurveda is an Ayurvedic and nutraceutical wellness company developing products inspired by traditional Indian wellness knowledge and modern consumer needs.',
+    'VRIKSHA VAIDYA AYURVEDA is an Ayurvedic and nutraceutical wellness company developing products inspired by traditional Indian wellness knowledge and modern consumer needs.',
     path: '/about',
     image: images.ayurveda
   });
@@ -26,12 +26,12 @@ export function About() {
   return (
     <>
       <PageHero
-        eyebrow="About Vrukshya Vaidya Ayurveda"
+        eyebrow="About VRIKSHA VAIDYA AYURVEDA"
         title="A Modern Ayurvedic Wellness Company"
         crumbs={[{ label: 'About' }]}
         intro={
         <p>
-            Vrukshya Vaidya Ayurveda is an Ayurvedic and nutraceutical wellness company focused on developing and manufacturing products
+            VRIKSHA VAIDYA AYURVEDA is an Ayurvedic and nutraceutical wellness company focused on developing and manufacturing products
             inspired by <strong className="font-semibold text-forest">traditional Indian wellness knowledge and modern consumer needs</strong>.
           </p>
         }
@@ -59,7 +59,7 @@ export function About() {
         </div>
       </section>
 
-      {/* Why Vrukshya */}
+      {/* Why Vriksha */}
       <section className="bg-forest py-24 md:py-32 text-ivory" aria-labelledby="name-heading">
         <div className="mx-auto grid max-w-site gap-14 px-5 md:px-8 lg:grid-cols-12 lg:items-center lg:gap-20 lg:px-12">
           <Reveal className="lg:col-span-5">
@@ -68,7 +68,7 @@ export function About() {
             </div>
           </Reveal>
           <div className="lg:col-span-7">
-            <SectionHeader tone="light" eyebrow="Brand Story" title={<span id="name-heading">Why “Vrukshya”?</span>} />
+            <SectionHeader tone="light" eyebrow="Brand Story" title={<span id="name-heading">Why “Vriksha”?</span>} />
             <Reveal className="mt-6 text-[17px] leading-relaxed text-ivory/80 max-w-xl">
               <p>The name evokes the idea of the tree—a symbol of life, nourishment, growth, roots and continuity.</p>
               <p className="mt-6 text-[12px] font-semibold uppercase tracking-[0.2em] text-gold-soft">A tree connects</p>
@@ -107,7 +107,7 @@ export function About() {
                 )}
               </ul>
               <p className="mt-8 text-[17px] leading-relaxed text-charcoal/75">
-                Ayurveda's principles can inspire a more balanced approach to everyday living. Vrukshya Vaidya Ayurveda translates that
+                Ayurveda's principles can inspire a more balanced approach to everyday living. VRIKSHA VAIDYA AYURVEDA translates that
                 philosophy into <strong className="font-semibold text-forest">convenient contemporary product formats</strong>.
               </p>
               <p className="mt-8 text-[12px] font-semibold uppercase tracking-[0.18em] text-charcoal/60">Our formats may include</p>
@@ -133,7 +133,7 @@ export function About() {
           <div className="lg:col-span-6">
             <SectionHeader
               title={<span id="statement-heading">Rooted in Wisdom. Growing With Science.</span>}
-              intro="Vrukshya Vaidya Ayurveda respects where Ayurveda comes from while embracing where modern wellness is going." />
+              intro="VRIKSHA VAIDYA AYURVEDA respects where Ayurveda comes from while embracing where modern wellness is going." />
             
             <Reveal className="mt-10 flex flex-col gap-3 sm:flex-row">
               <ButtonLink to="/quality" arrow>

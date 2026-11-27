@@ -1,35 +1,49 @@
 /**
  * CENTRAL SITE CONFIGURATION — edit this file to update business details site-wide.
- * Values flagged `isPlaceholder: true` are NOT real and must be replaced before launch.
  */
 import type { Certification } from '../types/content';
 
+const registeredOffice = {
+  label: 'Registered Office',
+  lines: ['A-101, Doctor House,', 'Near Parimal Garden, Ellis Bridge,', 'Ahmedabad – 380009, Gujarat, India.'],
+  fullAddress: 'A-101, Doctor House, Near Parimal Garden, Ellis Bridge, Ahmedabad – 380009, Gujarat, India.',
+  streetAddress: 'A-101, Doctor House, Near Parimal Garden, Ellis Bridge',
+  locality: 'Ahmedabad',
+  region: 'Gujarat',
+  postalCode: '380009',
+  country: 'IN'
+};
+
+const regionalOffice = {
+  label: 'Regional Office',
+  lines: ['7001, Roongta Shopping Hub,', 'Indira Nagar,', 'Nashik – 422009, Maharashtra, India.'],
+  fullAddress: '7001, Roongta Shopping Hub, Indira Nagar, Nashik – 422009, Maharashtra, India.',
+  streetAddress: '7001, Roongta Shopping Hub, Indira Nagar',
+  locality: 'Nashik',
+  region: 'Maharashtra',
+  postalCode: '422009',
+  country: 'IN'
+};
+
 export const siteConfig = {
-  name: 'Vrukshya Vaidya Ayurveda',
-  shortName: 'Vrukshya Vaidya',
+  name: 'VRIKSHA VAIDYA AYURVEDA',
+  shortName: 'VRIKSHA VAIDYA',
   tagline: 'Ancient Wisdom. Modern Wellness.',
   descriptor: 'Ayurvedic Products • Nutraceuticals • Herbal Wellness • Botanical Nutrition',
   // EDITABLE: replace with the live production domain
   siteUrl: 'https://www.vrukshyavaidya.com',
   logoUrl: "/c64b29f5-065b-474c-9b70-70e1a6ba9410.jpg",
 
-
-  // Address taken from the supplied logo/address asset
-  address: {
-    lines: ['7071 - Roontha Shopping Hub,', 'Near Mumbai Agra Highway,', 'Indiranagar, Nashik'],
-    locality: 'Nashik',
-    region: 'Maharashtra',
-    country: 'IN'
-  },
-
-  // EDITABLE PLACEHOLDERS — not real contact details
-  phone: { display: '+91 XXXXX XXXXX', dial: '+91XXXXXXXXXX', isPlaceholder: true },
-  email: { display: 'hello@vrukshyavaidya.com', isPlaceholder: true },
+  offices: [registeredOffice, regionalOffice],
+  address: registeredOffice,
+  phone: { display: '+91 9021897241', dial: '+919021897241', isPlaceholder: false },
+  secondaryPhone: { display: '+91 8866878783', dial: '+918866878783', isPlaceholder: false },
+  email: { display: 'Vrikshavaidyaayurveda@gmail.com', isPlaceholder: false },
   whatsapp: {
-    number: '91XXXXXXXXXX',
+    number: '919021897241',
     message:
-    'Hello Vrukshya Vaidya Ayurveda, I would like to know more about your products and wellness solutions.',
-    isPlaceholder: true
+    'Hello VRIKSHA VAIDYA AYURVEDA, I would like to know more about your products and wellness solutions.',
+    isPlaceholder: false
   },
 
   // EDITABLE: add social profile URLs when available, e.g. { label: 'Instagram', url: '...' }
@@ -40,9 +54,6 @@ export const siteConfig = {
 
   // Referenced in the source document — confirm before presenting publicly
   parentCompany: { name: 'Bionextaa Life Science Pvt. Ltd.', confirmed: false },
-
-  // EDITABLE: Google Maps embed URL (leave empty to show placeholder)
-  mapEmbedUrl: '',
 
   api: {
     manufacturingInquiry: 'https://example.com/api/manufacturing-inquiry',

@@ -27,7 +27,7 @@ export function HomeIntro() {
               Modern lifestyles have changed dramatically, but the fundamental principles of wellbeing remain timeless.
             </p>
             <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-charcoal/75">
-              Vrukshya Vaidya Ayurveda brings the wisdom of Ayurveda into contemporary wellness through thoughtfully developed{' '}
+              VRIKSHA VAIDYA AYURVEDA brings the wisdom of Ayurveda into contemporary wellness through thoughtfully developed{' '}
               <strong className="font-semibold text-forest">Ayurvedic products, herbal formulations and nutraceutical solutions</strong>.
             </p>
             <p className="mt-10 text-[12px] font-semibold uppercase tracking-[0.18em] text-charcoal/60">

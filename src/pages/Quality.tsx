@@ -13,7 +13,7 @@ export function Quality() {
   useSEO({
     title: 'Quality You Can Understand',
     description:
-    'Quality begins with the raw material and continues through formulation, manufacturing, testing, packaging and storage. Explore the Vrukshya Vaidya Ayurveda quality approach.',
+    'Quality begins with the raw material and continues through formulation, manufacturing, testing, packaging and storage. Explore the VRIKSHA VAIDYA AYURVEDA quality approach.',
     path: '/quality',
     image: images.lab
   });
@@ -94,7 +94,7 @@ export function Quality() {
                   <p className="font-serif text-2xl text-forest">Credentials will appear here once verified.</p>
                   <p className="mt-2 text-[14px] leading-relaxed text-charcoal/70">
                     Claims such as GMP, ISO, AYUSH licence, FSSAI licence, NABL testing, third-party laboratory testing or organic certification
-                    will only be displayed if Vrukshya Vaidya Ayurveda actually holds the relevant certificate or licence.
+                    will only be displayed if VRIKSHA VAIDYA AYURVEDA actually holds the relevant certificate or licence.
                   </p>
                 </div>
               </div>

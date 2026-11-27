@@ -27,7 +27,7 @@ export function IngredientDetail() {
       '@type': 'Article',
       headline: `${ing.name} — ${ing.botanicalName}`,
       image: ing.image,
-      publisher: { '@type': 'Organization', name: 'Vrukshya Vaidya Ayurveda' }
+      publisher: { '@type': 'Organization', name: 'VRIKSHA VAIDYA AYURVEDA' }
     } :
     undefined
   });

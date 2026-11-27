@@ -17,7 +17,7 @@ export function PhilosophyPillars({ showIntro = true }: PhilosophyPillarsProps) 
           <Reveal className="lg:col-span-5 space-y-4 text-[16px] leading-relaxed text-charcoal/75">
               <p>Ayurveda represents one of India's longstanding systems of traditional knowledge.</p>
               <p>
-                At Vrukshya Vaidya Ayurveda, we aim to preserve the spirit of this knowledge while presenting it through products suitable for
+                At VRIKSHA VAIDYA AYURVEDA, we aim to preserve the spirit of this knowledge while presenting it through products suitable for
                 modern consumers.
               </p>
               <p>
