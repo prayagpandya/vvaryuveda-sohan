@@ -31,7 +31,7 @@ export const siteConfig = {
   tagline: 'Ancient Wisdom. Modern Wellness.',
   descriptor: 'Ayurvedic Products • Nutraceuticals • Herbal Wellness • Botanical Nutrition',
   // EDITABLE: replace with the live production domain
-  siteUrl: 'https://www.vrukshyavaidya.com',
+  siteUrl: 'https://www.vvayurveda.in',
   logoUrl: "/c64b29f5-065b-474c-9b70-70e1a6ba9410.jpg",
 
   offices: [registeredOffice, regionalOffice],
